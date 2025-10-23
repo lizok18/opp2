@@ -1,0 +1,4 @@
+/home/user/Opp2/build/CMakeFiles/main.dir
+/home/user/Opp2/build/CMakeFiles/tests.dir
+/home/user/Opp2/build/CMakeFiles/edit_cache.dir
+/home/user/Opp2/build/CMakeFiles/rebuild_cache.dir
