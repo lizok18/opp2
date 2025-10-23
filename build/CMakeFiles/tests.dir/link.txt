@@ -1,1 +1,0 @@
-/usr/bin/c++ CMakeFiles/tests.dir/tests/test_six.cpp.o CMakeFiles/tests.dir/src/six.cpp.o -o tests 
